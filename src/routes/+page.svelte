@@ -28,7 +28,7 @@
 </svelte:head>
 
 <Nav />
-<main>
+<main id="top">
 	<Hero />
 	<Features />
 	<Showcase />
